@@ -1,0 +1,16 @@
+{
+  "name": "vector-dj-service",
+  "version": "1.0.0",
+  "description": "Web profesional para servicio de DJs — playlists, eventos y contacto",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["dj", "music", "events", "playlists", "express"],
+  "author": "VECTOR DJ Service",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vector DJs | La musica que define tu evento</title>
+    <meta
+      name="description"
+      content="Servicio profesional de DJs: playlists premium, organizacion de eventos y experiencia club moderna para marcas, fiestas y festivales."
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content="Vector DJs" />
+    <meta
+      property="og:description"
+      content="Playlists, eventos y DJs para una experiencia musical inolvidable."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+
+    <!-- Typography: bold urban + clean supporting family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a href="#home" class="brand">VECTOR <span>DJS</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="siteNav" class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Sobre Nosotros</a>
+        <a href="#events">Eventos</a>
+        <a href="#playlists">Playlists</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-lights" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">DJ Collective | Events | Music Curation</p>
+            <h1>La musica que define tu evento</h1>
+            <p>
+              Creamos atmosferas unicas con sonidos techno, house y electronica de
+              alto impacto. Desde fiestas privadas hasta experiencias masivas.
+            </p>
+            <div class="hero-actions">
+              <a href="#playlists" class="btn btn-primary">Escuchar playlists</a>
+              <a href="#contact" class="btn btn-secondary">Reservar DJ</a>
+            </div>
+          </div>
+          <div class="hero-panel reveal delay-1">
+            <p class="panel-title">LIVE ENERGY</p>
+            <div class="equalizer" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+            </div>
+            <ul>
+              <li>+120 eventos producidos</li>
+              <li>+45 playlists curadas</li>
+              <li>Audiencia social +250K</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section preview">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Preview</p>
+            <h2>Playlists en tendencia</h2>
+          </div>
+          <div class="playlist-preview-grid">
+            <article class="preview-card reveal">
+              <h3>Night Drive Techno</h3>
+              <p>Groove oscuro para sesiones nocturnas.</p>
+              <button class="mini-play" data-track="Night Drive Techno">Play</button>
+            </article>
+            <article class="preview-card reveal delay-1">
+              <h3>House Selecta</h3>
+              <p>House elegante para rooftop y sunset parties.</p>
+              <button class="mini-play" data-track="House Selecta">Play</button>
+            </article>
+            <article class="preview-card reveal delay-2">
+              <h3>Hard Pulse</h3>
+              <p>Ritmos intensos para picos de energia.</p>
+              <button class="mini-play" data-track="Hard Pulse">Play</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <p class="eyebrow">Sobre Nosotros</p>
+            <h2>Una marca DJ con vision de club global</h2>
+            <p>
+              Somos un equipo de DJs, productores y curadores musicales enfocados
+              en transformar cada evento en una historia sonora. Combinamos una
+              identidad moderna con ejecucion profesional para marcas y publico
+              joven.
+            </p>
+            <p>
+              Nuestra propuesta conecta musica, visuales y redes sociales para
+              amplificar cada experiencia en Instagram y plataformas digitales.
+            </p>
+          </div>
+          <div class="team-cards reveal delay-1">
+            <article class="team-card">
+              <h3>Nova Pulse</h3>
+              <p>Techno / Peak Time</p>
+            </article>
+            <article class="team-card">
+              <h3>Kira Volt</h3>
+              <p>House / Vocal Sessions</p>
+            </article>
+            <article class="team-card">
+              <h3>RFX Unit</h3>
+              <p>Hybrid DJ Set / Live FX</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="events" class="section events">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Eventos</p>
+            <h2>Pasados y proximos</h2>
+          </div>
+          <div class="events-grid">
+            <article class="event-card featured reveal">
+              <span class="badge">Destacado</span>
+              <h3>Neon District Festival</h3>
+              <p>25 Mayo 2026 | Madrid</p>
+              <p>Main stage techno experience con visuales inmersivas.</p>
+            </article>
+            <article class="event-card reveal delay-1">
+              <h3>Urban Roof Session</h3>
+              <p>10 Abril 2026 | Barcelona</p>
+              <p>Atardecer house y deep vibes para comunidad creativa.</p>
+            </article>
+            <article class="event-card reveal delay-2">
+              <h3>Warehouse 3AM</h3>
+              <p>Evento pasado | Valencia</p>
+              <p>Set de alta energia con publico internacional.</p>
+            </article>
+            <article class="event-card reveal delay-1">
+              <h3>Private Brand Experience</h3>
+              <p>Evento pasado | Sevilla</p>
+              <p>Activacion de marca premium con sonido a medida.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="playlists" class="section playlists">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Playlists</p>
+            <h2>Curadas para cada energia</h2>
+          </div>
+
+          <div class="playlist-filters reveal">
+            <button class="chip active" data-filter="all">Todo</button>
+            <button class="chip" data-filter="techno">Techno</button>
+            <button class="chip" data-filter="house">House</button>
+            <button class="chip" data-filter="melodic">Melodic</button>
+            <button class="chip" data-filter="hard">Hard</button>
+          </div>
+
+          <div class="playlist-app" id="playlistApp">
+            <article class="playlist-card reveal" data-genre="techno">
+              <div class="art"></div>
+              <div>
+                <h3>Black Room</h3>
+                <p>Techno oscuro, industrial y contundente.</p>
+                <button class="btn-play" data-track="Black Room">Reproducir</button>
+              </div>
+            </article>
+
+            <article class="playlist-card reveal delay-1" data-genre="house">
+              <div class="art"></div>
+              <div>
+                <h3>Velvet House</h3>
+                <p>House elegante para warm-up premium.</p>
+                <button class="btn-play" data-track="Velvet House">Reproducir</button>
+              </div>
+            </article>
+
+            <article class="playlist-card reveal delay-2" data-genre="melodic">
+              <div class="art"></div>
+              <div>
+                <h3>Afterlight Melodic</h3>
+                <p>Melodias atmosfericas con tension progresiva.</p>
+                <button class="btn-play" data-track="Afterlight Melodic">Reproducir</button>
+              </div>
+            </article>
+
+            <article class="playlist-card reveal" data-genre="hard">
+              <div class="art"></div>
+              <div>
+                <h3>Hard Pulse X</h3>
+                <p>Kick fuerte y energia para horario central.</p>
+                <button class="btn-play" data-track="Hard Pulse X">Reproducir</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="now-playing" id="nowPlaying" aria-live="polite">
+            No hay reproduccion activa
+          </div>
+        </div>
+      </section>
+
+      <section class="section instagram">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Instagram</p>
+            <h2>Conecta con nuestra comunidad</h2>
+          </div>
+          <div class="insta-grid">
+            <article class="insta-card reveal"><span>@vectordjs</span> Backstage setup</article>
+            <article class="insta-card reveal delay-1"><span>@vectordjs</span> Crowd energy 02:14 AM</article>
+            <article class="insta-card reveal delay-2"><span>@vectordjs</span> New playlist drop</article>
+            <article class="insta-card reveal delay-1"><span>@vectordjs</span> Studio preview</article>
+          </div>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-secondary insta-btn">
+            Ir a Instagram
+          </a>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <p class="eyebrow">Contacto</p>
+            <h2>Reserva tu experiencia DJ</h2>
+            <p>
+              Cuéntanos tu idea y te proponemos una experiencia sonora personalizada
+              para tu evento, marca o venue.
+            </p>
+            <a
+              href="https://wa.me/34123456789"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary"
+            >
+              WhatsApp directo
+            </a>
+          </div>
+
+          <form id="contactForm" class="contact-form reveal delay-1">
+            <!-- Formulario simple para captacion inicial de clientes -->
+            <label>
+              Nombre
+              <input type="text" name="name" placeholder="Tu nombre" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="tu@email.com" required />
+            </label>
+            <label>
+              Tipo de evento
+              <input type="text" name="eventType" placeholder="Festival, boda, marca..." required />
+            </label>
+            <label>
+              Mensaje
+              <textarea name="message" rows="4" placeholder="Cuéntanos los detalles" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section final-cta">
+        <div class="container final-cta-inner reveal">
+          <h2>Sube el nivel de tu evento con sonido profesional</h2>
+          <a href="#contact" class="btn btn-primary">Hablemos hoy</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Vector DJs. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
