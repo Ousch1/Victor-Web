@@ -1,6 +1,6 @@
-# 🎧 Vector DJs – Web para servicio de DJs
+# 🎧 DJS.PLUS – Web para servicio de DJs
 
-> Web para un servicio de DJs de Talavera de la Reina: presentación del equipo, eventos, playlists, blog y **formulario de reservas con API propia**.
+> Web para un servicio de DJs de Talavera de la Reina (🌐 [ver web en vivo](https://victor-web-umber.vercel.app)): presentación del equipo, eventos, playlists, blog y **formulario de reservas con API propia**.
 
 ## ✨ Funcionalidades
 
